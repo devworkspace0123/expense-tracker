@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Practice</title>
+    <style>
+        .box{
+            width: 500px;
+            height: 300px;
+            display: grid;
+            align-items: center;
+            justify-content: center;
+            margin-left: 400px;
+            border: 1px lightgray solid;
+            border-radius: 10px;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif
+        }
+        .add{
+            background-color: #028002;
+            color: white;
+            height: 30px;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+        .view{
+            background-color: black;
+            color: white;
+            height: 30px;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+        .result{
+            width: 500px;
+            height: 300px;
+            display: grid;
+            align-items: center;
+            justify-content: center;
+            margin-left: 400px;
+            margin-top: 40px;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif
+        }
+        .expense {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h1>Expense Tracker</h1>
+    <label for="category">Category:
+    <input type="text" class="category">
+    </label>
+    <label for="amount">Amount:
+    <input type="number" class="amount"></label>
+    <button class="add">Add Expenses</button>
+    <button class="view">View Expenses</button>
+
+
+</div>
+<div class="result"></div>
+<script src='expense-tracker.js'></script>
+</body>
+</html>
